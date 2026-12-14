@@ -1,5 +1,5 @@
 {% set name = "fast_float" %}
-{% set version = "8.2.3" %}
+{% set version = "8.2.10" %}
 
 package:
   name: {{ name }}
@@ -8,7 +8,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://github.com/fastfloat/fast_float/archive/v{{ version }}.tar.gz
-  sha256: fa811076bad7b7151ce826005a7213971c879b192ee4505a7016c8413038c2d0
+  sha256: 76f958dd97b1cf4d8862d1f0986a47d4bdfa8845252bae15ef0f40de3b95961f
 
 build:
   number: 0
